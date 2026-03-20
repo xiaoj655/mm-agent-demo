@@ -13,13 +13,10 @@
 	import { sortStatus, sortedResult, ollamaConnected } from '$lib/stores';
 </script>
 
-<div class="h-screen flex flex-col">
-	<!-- Header -->
-	<header class="border-b border-border px-6 py-3 flex items-center justify-between shrink-0">
-		<div>
-			<h1 class="text-lg font-bold">SLM Sort Demo</h1>
-			<p class="text-xs text-muted-foreground">用小语言模型作为排序比较函数</p>
-		</div>
+<div class="h-full flex flex-col">
+	<!-- Page-level sub-header -->
+	<div class="border-b border-border px-6 py-2 flex items-center justify-between shrink-0">
+		<p class="text-xs text-muted-foreground">用小语言模型作为排序比较函数</p>
 		<div class="flex items-center gap-2">
 			{#if $ollamaConnected === true}
 				<span class="flex items-center gap-1 text-xs text-emerald-600">
@@ -35,7 +32,7 @@
 				</span>
 			{/if}
 		</div>
-	</header>
+	</div>
 
 	<!-- Main content -->
 	<div class="flex flex-1 overflow-hidden">

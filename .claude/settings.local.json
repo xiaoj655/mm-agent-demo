@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(*)",
-      "WebSearch"
+      "WebSearch",
+      "mcp__svelte__svelte-autofixer"
     ]
   },
   "enableAllProjectMcpServers": true,
